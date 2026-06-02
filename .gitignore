@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Airflow
+logs/
+airflow.cfg
+webserver_config.py
+
+# Data files
+data/
+*.csv
+*.zip
+
+# Environment
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes (local)
+postgres-data/
